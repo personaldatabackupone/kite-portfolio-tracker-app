@@ -1,0 +1,68 @@
+[
+  {
+    "account_id": 1,
+    "tradingsymbol": "RELIANCE",
+    "exchange": "NSE",
+    "quantity": 50,
+    "average_price": 1240.50,
+    "last_price": 1315.20,
+    "pnl": 3735.00,
+    "day_change_percentage": 1.45,
+    "synced_at": "2026-12-05T10:30:00.000Z"
+  },
+  {
+    "account_id": 1,
+    "tradingsymbol": "TCS",
+    "exchange": "NSE",
+    "quantity": 15,
+    "average_price": 3890.00,
+    "last_price": 4120.75,
+    "pnl": 3461.25,
+    "day_change_percentage": 0.82,
+    "synced_at": "2026-12-05T10:30:00.000Z"
+  },
+  {
+    "account_id": 1,
+    "tradingsymbol": "HDFCBANK",
+    "exchange": "BSE",
+    "quantity": 40,
+    "average_price": 1680.00,
+    "last_price": 1625.50,
+    "pnl": -2180.00,
+    "day_change_percentage": -0.65,
+    "synced_at": "2026-12-05T10:30:00.000Z"
+  },
+  {
+    "account_id": 2,
+    "tradingsymbol": "INFY",
+    "exchange": "NSE",
+    "quantity": 30,
+    "average_price": 1520.00,
+    "last_price": 1690.40,
+    "pnl": 5112.00,
+    "day_change_percentage": 2.10,
+    "synced_at": "2026-12-05T10:30:00.000Z"
+  },
+  {
+    "account_id": 2,
+    "tradingsymbol": "TITAN",
+    "exchange": "BSE",
+    "quantity": 12,
+    "average_price": 3410.00,
+    "last_price": 3345.00,
+    "pnl": -780.00,
+    "day_change_percentage": -1.15,
+    "synced_at": "2026-12-05T10:30:00.000Z"
+  },
+  {
+    "account_id": 2,
+    "tradingsymbol": "GOLDBEES",
+    "exchange": "NSE",
+    "quantity": 500,
+    "average_price": 58.40,
+    "last_price": 64.90,
+    "pnl": 3250.00,
+    "day_change_percentage": 0.45,
+    "synced_at": "2026-12-05T10:30:00.000Z"
+  }
+]
